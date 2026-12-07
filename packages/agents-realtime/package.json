@@ -86,7 +86,7 @@
     "@openai/agents-core": "workspace:*",
     "@types/ws": "^8.18.1",
     "debug": "^4.4.0",
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   },
   "keywords": [
     "openai",
