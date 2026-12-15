@@ -240,8 +240,8 @@ importers:
         specifier: 0.3.9
         version: 0.3.9(@aws-sdk/credential-provider-node@3.972.33)(@openai/agents@0.3.9(@aws-sdk/credential-provider-node@3.972.33)(supports-color@8.1.1)(ws@8.23.0)(zod@3.25.76))(@openai/codex-sdk@0.86.0)(supports-color@8.1.1)(ws@8.23.0)(zod@3.25.76)
       hono:
-        specifier: ^4.12.25
-        version: 4.12.26
+        specifier: ^4.13.16
+        version: 4.13.16
       zod:
         specifier: ^3.23.8
         version: 3.25.76
@@ -6306,6 +6306,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
@@ -6459,6 +6460,10 @@ packages:
 
   hono@4.12.26:
     resolution: {integrity: sha512-uyZtpnYxM9CmQ7QsQknM4zN8EftNqhON1qYeIKM0Se67CCEe2c44xyGURwB0axX2fBDu1dqHrHAc1hmNT8ITkw==}
+    engines: {node: '>=16.9.0'}
+
+  hono@4.13.16:
+    resolution: {integrity: sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A==}
     engines: {node: '>=16.9.0'}
 
   hosted-git-info@7.0.2:
@@ -17002,6 +17007,8 @@ snapshots:
       parse-passwd: 1.0.0
 
   hono@4.12.26: {}
+
+  hono@4.13.16: {}
 
   hosted-git-info@7.0.2:
     dependencies:
